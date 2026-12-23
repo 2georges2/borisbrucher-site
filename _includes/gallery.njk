@@ -1,0 +1,26 @@
+---
+layout: layout.njk
+---
+<section class="works-grid">
+  {% for work in collections.works %}
+    {% if not filterCategory or work.data.category == filterCategory %}
+      <article class="work-card">
+        {% if work.data.image %}
+          <img src="{{ work.data.image }}" alt="{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}">
+        {% endif %}
+        <div class="work-title">{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}</div>
+        <div class="work-meta">
+          {{ work.data.details_fr if lang == 'fr' else work.data.details_en }}
+          {% if work.data.price %} — {{ work.data.price }}{% endif %}
+        </div>
+        {% if work.data.sold %}
+          <span class="sold-label">{{ 'Vendu' if lang == 'fr' else 'Sold' }}</span>
+        {% elif work.data.sumup_link %}
+          <a href="{{ work.data.sumup_link }}" target="_blank" rel="noopener" class="buy-btn">
+            {{ 'Acquérir' if lang == 'fr' else 'Acquire' }}
+          </a>
+        {% endif %}
+      </article>
+    {% endif %}
+  {% endfor %}
+</section>
