@@ -1,0 +1,142 @@
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --muted: #767676;
+  --border: #e5e5e5;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  padding: 28px 40px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+/* En-tête */
+.site-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 64px;
+}
+
+.site-title {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.lang-switch {
+  display: flex;
+  gap: 6px;
+  color: var(--muted);
+}
+
+.lang-switch a.active {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Grille galerie d'œuvres */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 48px 32px;
+  margin-bottom: 96px;
+}
+
+.work-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.work-title {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.work-meta {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.buy-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 16px;
+  border: 1px solid var(--text);
+  font-size: 13px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.buy-btn:hover {
+  background: var(--text);
+  color: var(--bg);
+  opacity: 1;
+}
+
+.sold-label {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Pied de page */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  .site-header {
+    margin-bottom: 40px;
+  }
+}
