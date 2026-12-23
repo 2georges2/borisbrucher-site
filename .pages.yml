@@ -1,0 +1,24 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: works
+    label: Œuvres (Works)
+    path: works
+    type: collection
+    fields:
+      - { name: title_en, label: Titre (EN), type: string, required: true }
+      - { name: title_fr, label: Titre (FR), type: string, required: true }
+      - name: category
+        label: Catégorie
+        type: select
+        options:
+          values: [drawings, ceramics, watercolors, furniture]
+      - { name: image, label: Photo de l'œuvre, type: image }
+      - { name: details_en, label: Technique & Dimensions (EN), type: string }
+      - { name: details_fr, label: Technique & Dimensions (FR), type: string }
+      - { name: price, label: Prix (ex. 450 €), type: string }
+      - { name: sumup_link, label: Lien de paiement SumUp, type: string }
+      - { name: sold, label: Vendu ?, type: boolean, default: false }
+      - { name: order, label: Ordre d'affichage, type: number, default: 10 }
