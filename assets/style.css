@@ -69,10 +69,19 @@ a:hover {
 /* Grille galerie d'œuvres */
 .works-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 48px 32px;
-  margin-bottom: 96px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 64px 56px;
+  max-width: 1040px;
+  margin: 0 auto 96px auto;
 }
+
+@media (max-width: 768px) {
+  .works-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
 
 .work-card {
   display: flex;
