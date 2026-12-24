@@ -2,7 +2,7 @@
 title_en: "Candleholder \"Rocaille\" "
 title_fr: Bougeoir Rocaille
 category: ceramics
-image: /assets/images/Bougeoir rocaille 3.jpg
+image: /assets/images/Bougeoir rocaille.png
 details_en: >-
   Céramique de Boris Brucher, signée sur le dessous "BB".   Dimensions : 180 x
   110 mm.
