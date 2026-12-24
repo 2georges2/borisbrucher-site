@@ -10,5 +10,5 @@ details_fr: >-
   Original ceramic sculpture by Boris Brucher, signed at the bottom "BB".  
   Dimensions : 180 x 110 mm.
 sold: true
-order: 10
+order: 4
 ---
