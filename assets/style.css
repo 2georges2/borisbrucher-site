@@ -74,12 +74,20 @@ a:hover {
   margin-bottom: 96px;
 }
 
+.work-card {
+  display: flex;
+  flex-direction: column;
+}
+
 .work-card img {
   width: 100%;
-  height: auto;
+  height: 380px;
+  object-fit: contain;
+  object-position: center bottom;
   display: block;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
+
 
 .work-title {
   font-size: 14px;
