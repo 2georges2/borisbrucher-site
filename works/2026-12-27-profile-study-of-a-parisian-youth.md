@@ -10,6 +10,7 @@ details_fr: >-
   Aquarelle sur papier, 2026.  Dimensions : 170 x 240 mm  Oeuvre originale de
   Boris Brucher, signée du monogramme "BB" au dos.  Envoyée depuis Paris, FR.
 price: "1200"
+sumup_link: https://pay.sumup.com/p/s/XRA66AS4CZ
 sold: false
 order: 10
 ---
