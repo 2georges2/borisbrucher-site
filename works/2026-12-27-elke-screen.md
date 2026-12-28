@@ -9,8 +9,8 @@ details_en: |-
   3 Panel: L155 x W3 x H145  
   Unique edition
 details_fr: |-
-  Brodeur : Jean-François Lesage, fondateur de Lesage Intérieurs I
-  llustrateur : Boris Brucher 
+  Brodeur : Jean-François Lesage, fondateur de Lesage Intérieurs 
+  Illustrateur : Boris Brucher 
   Designer : Florence Louisy 
   Acier inoxydable, lin, fil métallique, fil de coton, perles de verre 
   Vastrakala, Chennai 
