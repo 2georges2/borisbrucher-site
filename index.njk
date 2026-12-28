@@ -1,7 +1,21 @@
 ---
-layout: gallery.njk
-title: Works
+layout: layout.njk
+title: Home
 lang: en
 enUrl: /
 frUrl: /fr/
 ---
+
+<div class="home-hero">
+  <img src="/assets/images/home.jpg" alt="Boris Brucher">
+</div>
+
+<div class="newsletter-section">
+  <div class="newsletter-box">
+    <p class="newsletter-label">Subscribe for new works and exhibitions</p>
+    <form action="https://formspree.io" method="POST" class="newsletter-form">
+      <input type="email" name="email" placeholder="Email address" required>
+      <button type="submit">SUBSCRIBE</button>
+    </form>
+  </div>
+</div>
