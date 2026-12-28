@@ -9,7 +9,8 @@ details_en: >-
 details_fr: >-
   Encre et aquarelle sur papier, 2022.  Dimensions : 296 x 366 mm  Œuvre
   originale de Boris Brucher.
-price: "550"
+price: "450"
+sumup_link: https://buy.stripe.com/8x23cvbUJf240aX1ss0sU01
 sold: false
 order: 10
 ---
