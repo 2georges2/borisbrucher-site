@@ -34,7 +34,7 @@ layout: layout.njk
     <div class="product-details">
       <p>{{ work.data.details_fr if lang == 'fr' else work.data.details_en }}</p>
       {% if work.data.category != 'furniture' %}
-        
+        <p>{{ 'Expédié depuis Paris, FR.' if lang == 'fr' else 'Shipped from Paris, FR.' }}</p>
       {% endif %}
     </div>
   </div>
