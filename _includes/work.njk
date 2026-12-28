@@ -12,7 +12,7 @@ layout: layout.njk
     <h1 class="product-title">{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}</h1>
 
     {% if work.data.price %}
-      <div class="product-price">{{ work.data.price }}</div>
+     <div class="product-price">{{ work.data.price }}{% if '€' not in work.data.price %} €{% endif %}</div>
       <div class="product-tax">{{ 'Taxes incluses.' if lang == 'fr' else 'Tax included.' }}</div>
     {% endif %}
 
