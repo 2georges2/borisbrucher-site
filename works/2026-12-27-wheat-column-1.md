@@ -1,4 +1,6 @@
 ---
+title_en: Wheat column
+title_fr: Colonne des blés
 details_en: |-
   Ink and watercolor on paper, 2026.  
 
