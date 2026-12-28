@@ -1,4 +1,6 @@
 ---
+title_en: "\"Chou\" Column"
+title_fr: Colonne Chou
 details_en: |-
   Ink and watercolor on paper, 2022.  
 
