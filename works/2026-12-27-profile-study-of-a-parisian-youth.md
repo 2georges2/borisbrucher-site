@@ -1,4 +1,6 @@
 ---
+title_en: Profile study of a Parisian youth
+title_fr: Etude de profil d'un jeune Parisien
 details_en: |-
   Watercolor on paper, 2026.  
 
