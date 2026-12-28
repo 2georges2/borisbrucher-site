@@ -1,4 +1,6 @@
 ---
+title_en: Candleholder "Rocaille"
+title_fr: Bougeoir Rocaille
 details_en: |-
   Céramique de Boris Brucher, signée sur le dessous "BB".   
 
