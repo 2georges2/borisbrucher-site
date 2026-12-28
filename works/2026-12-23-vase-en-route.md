@@ -1,4 +1,6 @@
 ---
+title_en: "\"En Route\" Vase"
+title_fr: Vase En Route
 details_en: |-
   Ceramic vessel sculpted in Paris by Boris Brucher, march 2026.  
 
