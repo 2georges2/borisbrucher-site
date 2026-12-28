@@ -9,7 +9,6 @@ export default function(eleventyConfig) {
   });
 
   return {
-    pathPrefix: "/borisbrucher-site/",
     dir: {
       input: ".",
       includes: "_includes",
