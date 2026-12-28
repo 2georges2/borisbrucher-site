@@ -1,4 +1,6 @@
 ---
+title_en: Study of a male torso
+title_fr: Etude d'un torse masculin
 details_en: |-
   Original drawing by Boris Brucher, signed "BB" on the bottom right, 2026. 
 
