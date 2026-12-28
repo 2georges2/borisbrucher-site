@@ -1,4 +1,6 @@
 ---
+title_en: "\"Torch\" Vase"
+title_fr: Vase Torche
 details_en: |-
   Original ceramic sculpture by Boris Brucher, signed at the bottom "BB".   
 
