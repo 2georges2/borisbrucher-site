@@ -8,8 +8,8 @@ content:
     path: works
     type: collection
     fields:
-      - { name: title_en, label: Titre (EN), type: string, required: true }
-      - { name: title_fr, label: Titre (FR), type: string, required: true }
+      - { name: details_en, label: Technique & Dimensions (EN), type: text }
+      - { name: details_fr, label: Technique & Dimensions (FR), type: text }
       - name: category
         label: Catégorie
         type: select
