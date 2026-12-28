@@ -11,6 +11,10 @@ layout: layout.njk
             <img src="{{ work.data.image }}" alt="{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}">
           {% endif %}
           <div class="work-title">{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}</div>
+          <div class="work-meta">
+            {{ work.data.details_fr if lang == 'fr' else work.data.details_en }}
+            {% if work.data.price %} — {{ work.data.price }}{% if '€' not in work.data.price %} €{% endif %}{% endif %}
+          </div>
         </a>
         {% if work.data.sold %}
           <div class="work-meta">{{ 'Vendu' if lang == 'fr' else 'Sold' }}</div>
