@@ -157,3 +157,81 @@ a:hover {
     margin-bottom: 40px;
   }
 }
+/* Page fiche produit (comme Shopify) */
+.product-page {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 64px;
+  max-width: 1120px;
+  margin: 0 auto 96px auto;
+  align-items: start;
+}
+
+.product-image img {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  display: block;
+}
+
+.product-info {
+  padding-top: 12px;
+}
+
+.product-title {
+  font-size: 22px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.product-tax {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.acquire-btn {
+  display: inline-block;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+  padding: 14px 24px;
+  background: #f9f9f9;
+  border: 1px solid var(--border);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.acquire-btn:hover {
+  border-color: var(--text);
+  background: #ffffff;
+  opacity: 1;
+}
+
+.product-sold {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 32px;
+}
+
+.product-details p {
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .product-page {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
