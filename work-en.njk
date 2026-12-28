@@ -1,0 +1,13 @@
+---
+pagination:
+  data: collections.works
+  size: 1
+  alias: work
+permalink: "/works/{{ work.fileSlug }}/"
+layout: work.njk
+lang: en
+eleventyComputed:
+  title: "{{ work.data.title_en }}"
+  enUrl: "/works/{{ work.fileSlug }}/"
+  frUrl: "/fr/works/{{ work.fileSlug }}/"
+---
