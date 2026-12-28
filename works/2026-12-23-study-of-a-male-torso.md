@@ -10,6 +10,7 @@ details_fr: >-
   Dessin original de Boris Brucher, signé en bas à droite "BB", 2026.  Encre sur
   papier.  Dimensions : 210 x 297 mm.  Papier : Fabriano, 90 g/m2, sans acide.
 price: "250"
+sumup_link: https://buy.stripe.com/cNi5kDe2R7zC4rdc760sU04
 sold: false
 order: 1
 ---
