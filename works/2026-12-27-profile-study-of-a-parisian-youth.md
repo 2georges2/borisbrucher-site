@@ -12,7 +12,7 @@ details_fr: |-
 
   Dimensions : 170 x 240 mm  
 
-  Oeuvre originale de Boris Brucher, signée du monogramme "BB" au dos.  
+  Œuvre originale de Boris Brucher, signée du monogramme "BB" au dos.  
 category: watercolors
 image: /assets/images/Jeune parisien.jpeg
 price: "1200"
