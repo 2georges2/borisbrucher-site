@@ -235,3 +235,29 @@ a:hover {
     gap: 32px;
   }
 }
+/* Page Info (portrait centré + colonne de texte alignée comme Shopify) */
+.info-page {
+  max-width: 720px;
+  margin: 0 auto 96px auto;
+}
+
+.info-portrait {
+  display: block;
+  width: 240px;
+  height: auto;
+  margin: 0 auto 48px auto;
+}
+
+.info-page p {
+  margin-bottom: 24px;
+  line-height: 1.65;
+}
+
+.info-contact {
+  margin-top: 36px;
+}
+
+.info-page a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
