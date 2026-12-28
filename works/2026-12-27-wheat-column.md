@@ -10,6 +10,7 @@ details_fr: >-
   Encre et aquarelle sur papier, 2026.  Dimensions  : 296 x 366 mm   Œuvre
   originale de Boris Brucher.
 price: "550"
+sumup_link: https://buy.stripe.com/4gM28r2k9aLO1f19YY0sU03
 sold: false
 order: 10
 ---
