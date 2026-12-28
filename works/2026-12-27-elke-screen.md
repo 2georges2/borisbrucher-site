@@ -1,4 +1,6 @@
 ---
+title_en: Elke screen
+title_fr: Elke screen
 details_en: |-
   Embroiderer: Jean-François Lesage, Founder of Lesage Interieurs 
   Illustrator: Boris Brucher 
