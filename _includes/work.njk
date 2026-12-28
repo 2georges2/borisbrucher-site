@@ -1,0 +1,32 @@
+---
+layout: layout.njk
+---
+<article class="product-page">
+  <div class="product-image">
+    {% if work.data.image %}
+      <img src="{{ work.data.image }}" alt="{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}">
+    {% endif %}
+  </div>
+
+  <div class="product-info">
+    <h1 class="product-title">{{ work.data.title_fr if lang == 'fr' else work.data.title_en }}</h1>
+
+    {% if work.data.price %}
+      <div class="product-price">{{ work.data.price }}</div>
+      <div class="product-tax">{{ 'Taxes incluses.' if lang == 'fr' else 'Tax included.' }}</div>
+    {% endif %}
+
+    {% if work.data.sold %}
+      <div class="product-sold">{{ 'Vendu' if lang == 'fr' else 'Sold' }}</div>
+    {% elif work.data.sumup_link %}
+      <a href="{{ work.data.sumup_link }}" target="_blank" rel="noopener" class="acquire-btn">
+        {{ "ACQUÉRIR L'ŒUVRE" if lang == 'fr' else 'ACQUIRE ARTWORK' }}
+      </a>
+    {% endif %}
+
+    <div class="product-details">
+      <p>{{ work.data.details_fr if lang == 'fr' else work.data.details_en }}</p>
+      <p>{{ 'Expédié depuis Paris, FR.' if lang == 'fr' else 'Shipped from Paris, FR.' }}</p>
+    </div>
+  </div>
+</article>
