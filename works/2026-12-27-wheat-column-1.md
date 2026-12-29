@@ -14,7 +14,7 @@ details_fr: |-
 
   Œuvre originale de Boris Brucher.
 category: watercolors
-image: /assets/images/Colonne blés_sRGB_v4.jpg
+image: /assets/images/dessin_sRGB_v5.jpg
 price: "550"
 sumup_link: https://buy.stripe.com/bJe28rgaZdY01f15II0sU02
 sold: false
