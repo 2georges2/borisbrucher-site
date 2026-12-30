@@ -18,5 +18,5 @@ image: /assets/images/Jeune parisien.jpeg
 price: "1200"
 sumup_link: https://buy.stripe.com/3cI5kD9MBf242j5b320sU00
 sold: false
-order: 10
+order: 4
 ---
