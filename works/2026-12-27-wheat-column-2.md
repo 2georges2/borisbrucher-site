@@ -18,5 +18,5 @@ image: /assets/images/IMG_6782_sRGB_v5.jpg
 price: "550"
 sumup_link: https://buy.stripe.com/4gM28r2k9aLO1f19YY0sU03
 sold: false
-order: 10
+order: 3
 ---
