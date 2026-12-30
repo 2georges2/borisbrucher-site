@@ -21,5 +21,5 @@ details_fr: |+
 category: watercolors
 image: /assets/images/IMG_6743_sRGB_v5.jpg
 sold: true
-order: 10
+order: 1
 ---
